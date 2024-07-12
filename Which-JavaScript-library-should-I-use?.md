@@ -14,7 +14,7 @@ For example, let's say we want to display a list of the fruits in this array:
 const fruits = [‘apple’, ‘banana’, ‘orange’];
 ```
 
-To render a list in React, we tell it iterate through each item in the array:
+To render a list in React, we tell it to iterate through each item in the array:
 
 ```jsx
 return (
